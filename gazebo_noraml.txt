@@ -1,0 +1,216 @@
+[INFO] [launch]: All log files can be found below /home/dario/.ros/log/2025-09-11-09-35-11-458959-guagei-55161
+[INFO] [launch]: Default logging verbosity is set to INFO
+[INFO] [parameter_bridge-1]: process started with pid [55172]
+[INFO] [px4_tf_bridge.py-2]: process started with pid [55173]
+[INFO] [px4_odometry_bridge.py-3]: process started with pid [55174]
+[px4_odometry_bridge.py-3] [INFO] [1757604912.138753389] [px4_odometry_bridge]: PX4 Odometry Bridge started - Converting /fmu/out/vehicle_odometry to /odom
+[px4_tf_bridge.py-2] [INFO] [1757604912.226571707] [px4_tf_bridge]: PX4 TF Bridge started
+[parameter_bridge-1] [INFO] [1757604912.652413644] [ros_gz_bridge]: Creating GZ->ROS Bridge: [/world/default/model/x500_lidar_2d_0/link/link/sensor/lidar_2d_v2/scan (gz.msgs.LaserScan) -> /scan (sensor_msgs/msg/LaserScan)] (Lazy 0)
+[INFO] [map_server-4]: process started with pid [55247]
+[INFO] [amcl-5]: process started with pid [55248]
+[INFO] [controller_server-6]: process started with pid [55249]
+[INFO] [planner_server-7]: process started with pid [55250]
+[INFO] [behavior_server-8]: process started with pid [55251]
+[INFO] [bt_navigator-9]: process started with pid [55252]
+[INFO] [waypoint_follower-10]: process started with pid [55253]
+[INFO] [lifecycle_manager-11]: process started with pid [55254]
+[planner_server-7] [INFO] [1757604914.037423406] [planner_server]: 
+[planner_server-7] 	planner_server lifecycle node launched. 
+[planner_server-7] 	Waiting on external lifecycle transitions to activate
+[planner_server-7] 	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[planner_server-7] [INFO] [1757604914.038826581] [planner_server]: Creating
+[bt_navigator-9] [INFO] [1757604914.039946925] [bt_navigator]: 
+[bt_navigator-9] 	bt_navigator lifecycle node launched. 
+[bt_navigator-9] 	Waiting on external lifecycle transitions to activate
+[bt_navigator-9] 	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[bt_navigator-9] [INFO] [1757604914.041322347] [bt_navigator]: Creating
+[amcl-5] [INFO] [1757604914.044077787] [amcl]: 
+[amcl-5] 	amcl lifecycle node launched. 
+[amcl-5] 	Waiting on external lifecycle transitions to activate
+[amcl-5] 	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[amcl-5] [INFO] [1757604914.044527825] [amcl]: Creating
+[behavior_server-8] [INFO] [1757604914.044617618] [behavior_server]: 
+[behavior_server-8] 	behavior_server lifecycle node launched. 
+[behavior_server-8] 	Waiting on external lifecycle transitions to activate
+[behavior_server-8] 	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[waypoint_follower-10] [INFO] [1757604914.048854018] [waypoint_follower]: 
+[waypoint_follower-10] 	waypoint_follower lifecycle node launched. 
+[waypoint_follower-10] 	Waiting on external lifecycle transitions to activate
+[waypoint_follower-10] 	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[waypoint_follower-10] [INFO] [1757604914.049191931] [waypoint_follower]: Creating
+[lifecycle_manager-11] [INFO] [1757604914.051199405] [lifecycle_manager_navigation]: Creating
+[controller_server-6] [INFO] [1757604914.053273833] [controller_server]: 
+[controller_server-6] 	controller_server lifecycle node launched. 
+[controller_server-6] 	Waiting on external lifecycle transitions to activate
+[controller_server-6] 	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[lifecycle_manager-11] [INFO] [1757604914.055564716] [lifecycle_manager_navigation]: [34m[1mCreating and initializing lifecycle service clients[0m[0m
+[controller_server-6] [INFO] [1757604914.056738709] [controller_server]: Creating controller server
+[planner_server-7] [INFO] [1757604914.058195665] [global_costmap.global_costmap]: 
+[planner_server-7] 	global_costmap lifecycle node launched. 
+[planner_server-7] 	Waiting on external lifecycle transitions to activate
+[planner_server-7] 	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[planner_server-7] [INFO] [1757604914.058855433] [global_costmap.global_costmap]: Creating Costmap
+[map_server-4] [INFO] [1757604914.064761226] [map_server]: 
+[map_server-4] 	map_server lifecycle node launched. 
+[map_server-4] 	Waiting on external lifecycle transitions to activate
+[map_server-4] 	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[map_server-4] [INFO] [1757604914.064974913] [map_server]: Creating
+[controller_server-6] [INFO] [1757604914.071918798] [local_costmap.local_costmap]: 
+[controller_server-6] 	local_costmap lifecycle node launched. 
+[controller_server-6] 	Waiting on external lifecycle transitions to activate
+[controller_server-6] 	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[controller_server-6] [INFO] [1757604914.072652001] [local_costmap.local_costmap]: Creating Costmap
+[lifecycle_manager-11] [INFO] [1757604914.075487461] [lifecycle_manager_navigation]: [34m[1mStarting managed nodes bringup...[0m[0m
+[lifecycle_manager-11] [INFO] [1757604914.075549487] [lifecycle_manager_navigation]: [34m[1mConfiguring map_server[0m[0m
+[map_server-4] [INFO] [1757604914.075971310] [map_server]: Configuring
+[map_server-4] [INFO] [1757604914.076059819] [map_io]: Loading yaml file: /home/dario/Workspaces/ws_sensor_combined/install/px4_ros_com/share/px4_ros_com/maps/greenhouse_map.yaml
+[map_server-4] [INFO] [1757604914.076461072] [map_io]: resolution: 0.05
+[map_server-4] [INFO] [1757604914.076476242] [map_io]: origin[0]: -9.61
+[map_server-4] [INFO] [1757604914.076480487] [map_io]: origin[1]: -8.4
+[map_server-4] [INFO] [1757604914.076486248] [map_io]: origin[2]: 0
+[map_server-4] [INFO] [1757604914.076490565] [map_io]: free_thresh: 0.25
+[map_server-4] [INFO] [1757604914.076494797] [map_io]: occupied_thresh: 0.65
+[map_server-4] [INFO] [1757604914.076500777] [map_io]: mode: trinary
+[map_server-4] [INFO] [1757604914.076506370] [map_io]: negate: 0
+[map_server-4] [INFO] [1757604914.076725503] [map_io]: Loading image_file: /home/dario/Workspaces/ws_sensor_combined/install/px4_ros_com/share/px4_ros_com/maps/greenhouse_map.pgm
+[map_server-4] [INFO] [1757604914.088465675] [map_io]: Read map /home/dario/Workspaces/ws_sensor_combined/install/px4_ros_com/share/px4_ros_com/maps/greenhouse_map.pgm: 385 X 341 map @ 0.05 m/cell
+[lifecycle_manager-11] [INFO] [1757604914.095566440] [lifecycle_manager_navigation]: [34m[1mConfiguring amcl[0m[0m
+[amcl-5] [INFO] [1757604914.095887960] [amcl]: Configuring
+[amcl-5] [INFO] [1757604914.096016635] [amcl]: initTransforms
+[amcl-5] [INFO] [1757604914.108781167] [amcl]: initPubSub
+[amcl-5] [INFO] [1757604914.116738802] [amcl]: Subscribed to map topic.
+[lifecycle_manager-11] [INFO] [1757604914.120419300] [lifecycle_manager_navigation]: [34m[1mConfiguring controller_server[0m[0m
+[controller_server-6] [INFO] [1757604914.718689750] [controller_server]: Configuring controller interface
+[controller_server-6] [INFO] [1757604914.718755277] [controller_server]: getting progress checker plugins..
+[controller_server-6] [INFO] [1757604914.718961395] [controller_server]: getting goal checker plugins..
+[controller_server-6] [INFO] [1757604914.719020588] [controller_server]: Controller frequency set to 20.0000Hz
+[controller_server-6] [INFO] [1757604914.719079681] [local_costmap.local_costmap]: Configuring
+[controller_server-6] [INFO] [1757604914.726612603] [local_costmap.local_costmap]: Using plugin "obstacle_layer"
+[controller_server-6] [INFO] [1757604914.730765427] [local_costmap.local_costmap]: Subscribed to Topics: scan
+[controller_server-6] [INFO] [1757604914.734669645] [local_costmap.local_costmap]: Initialized plugin "obstacle_layer"
+[controller_server-6] [INFO] [1757604914.734698950] [local_costmap.local_costmap]: Using plugin "inflation_layer"
+[controller_server-6] [INFO] [1757604914.735261851] [local_costmap.local_costmap]: Initialized plugin "inflation_layer"
+[controller_server-6] [INFO] [1757604914.752961402] [controller_server]: Created progress_checker : progress_checker of type nav2_controller::SimpleProgressChecker
+[controller_server-6] [INFO] [1757604914.753493471] [controller_server]: Controller Server has progress_checker  progress checkers available.
+[controller_server-6] [INFO] [1757604914.754059253] [controller_server]: Created goal checker : general_goal_checker of type nav2_controller::SimpleGoalChecker
+[controller_server-6] [INFO] [1757604914.754384468] [controller_server]: Controller Server has general_goal_checker  goal checkers available.
+[controller_server-6] [INFO] [1757604914.756881425] [controller_server]: Created controller : FollowPath of type dwb_core::DWBLocalPlanner
+[controller_server-6] [INFO] [1757604914.757321010] [controller_server]: Setting transform_tolerance to 0.200000
+[controller_server-6] [INFO] [1757604914.767477087] [controller_server]: Using critic "RotateToGoal" (dwb_critics::RotateToGoalCritic)
+[controller_server-6] [INFO] [1757604914.767876365] [controller_server]: Critic plugin initialized
+[controller_server-6] [INFO] [1757604914.768005491] [controller_server]: Using critic "Oscillation" (dwb_critics::OscillationCritic)
+[controller_server-6] [INFO] [1757604914.768655648] [controller_server]: Critic plugin initialized
+[controller_server-6] [INFO] [1757604914.768839332] [controller_server]: Using critic "BaseObstacle" (dwb_critics::BaseObstacleCritic)
+[controller_server-6] [INFO] [1757604914.769002113] [controller_server]: Critic plugin initialized
+[controller_server-6] [INFO] [1757604914.769138138] [controller_server]: Using critic "GoalAlign" (dwb_critics::GoalAlignCritic)
+[controller_server-6] [INFO] [1757604914.769536363] [controller_server]: Critic plugin initialized
+[controller_server-6] [INFO] [1757604914.769618658] [controller_server]: Using critic "PathAlign" (dwb_critics::PathAlignCritic)
+[controller_server-6] [INFO] [1757604914.769948326] [controller_server]: Critic plugin initialized
+[controller_server-6] [INFO] [1757604914.770033667] [controller_server]: Using critic "PathDist" (dwb_critics::PathDistCritic)
+[controller_server-6] [INFO] [1757604914.770341250] [controller_server]: Critic plugin initialized
+[controller_server-6] [INFO] [1757604914.770424869] [controller_server]: Using critic "GoalDist" (dwb_critics::GoalDistCritic)
+[controller_server-6] [INFO] [1757604914.770736055] [controller_server]: Critic plugin initialized
+[controller_server-6] [INFO] [1757604914.770757842] [controller_server]: Controller Server has FollowPath  controllers available.
+[lifecycle_manager-11] [INFO] [1757604914.779156701] [lifecycle_manager_navigation]: [34m[1mConfiguring planner_server[0m[0m
+[planner_server-7] [INFO] [1757604914.779370097] [planner_server]: Configuring
+[planner_server-7] [INFO] [1757604914.779414465] [global_costmap.global_costmap]: Configuring
+[planner_server-7] [INFO] [1757604914.786037682] [global_costmap.global_costmap]: Using plugin "static_layer"
+[planner_server-7] [INFO] [1757604914.789924863] [global_costmap.global_costmap]: Subscribing to the map topic (/map) with transient local durability
+[planner_server-7] [INFO] [1757604914.791835334] [global_costmap.global_costmap]: Initialized plugin "static_layer"
+[planner_server-7] [INFO] [1757604914.791874123] [global_costmap.global_costmap]: Using plugin "obstacle_layer"
+[planner_server-7] [INFO] [1757604914.792183617] [global_costmap.global_costmap]: Subscribed to Topics: scan
+[planner_server-7] [INFO] [1757604914.794821523] [global_costmap.global_costmap]: Initialized plugin "obstacle_layer"
+[planner_server-7] [INFO] [1757604914.794854984] [global_costmap.global_costmap]: Using plugin "inflation_layer"
+[planner_server-7] [INFO] [1757604914.795202666] [global_costmap.global_costmap]: Initialized plugin "inflation_layer"
+[planner_server-7] [INFO] [1757604914.812474393] [planner_server]: Created global planner plugin GridBased of type nav2_navfn_planner::NavfnPlanner
+[planner_server-7] [INFO] [1757604914.812517961] [planner_server]: Configuring plugin GridBased of type NavfnPlanner
+[planner_server-7] [INFO] [1757604914.812796668] [planner_server]: Planner Server has GridBased  planners available.
+[planner_server-7] [WARN] [1757604914.920609475] [planner_server.rclcpp]: failed to send response to /planner_server/change_state (timeout): client will not receive response, at ./src/rmw_response.cpp:153, at ./src/rcl/service.c:400
+[INFO] [rviz2-12]: process started with pid [55430]
+[rviz2-12] [INFO] [1757604917.300367140] [rviz2]: Stereo is NOT SUPPORTED
+[rviz2-12] [INFO] [1757604917.300661118] [rviz2]: OpenGl version: 4.6 (GLSL 4.6)
+[rviz2-12] [INFO] [1757604917.321689212] [rviz2]: Stereo is NOT SUPPORTED
+[WARNING] [launch]: user interrupted with ctrl-c (SIGINT)
+[behavior_server-8] [INFO] [1757604920.151606239] [rclcpp]: signal_handler(signum=2)
+[behavior_server-8] [INFO] [1757604920.151738656] [behavior_server]: Running Nav2 LifecycleNode rcl preshutdown (behavior_server)
+[behavior_server-8] [INFO] [1757604920.151835831] [behavior_server]: Destroying bond (behavior_server) to lifecycle manager.
+[bt_navigator-9] [INFO] [1757604920.151641166] [rclcpp]: signal_handler(signum=2)
+[bt_navigator-9] [INFO] [1757604920.151751768] [bt_navigator]: Running Nav2 LifecycleNode rcl preshutdown (bt_navigator)
+[bt_navigator-9] [INFO] [1757604920.151836100] [bt_navigator]: Destroying bond (bt_navigator) to lifecycle manager.
+[amcl-5] [INFO] [1757604920.151689643] [rclcpp]: signal_handler(signum=2)
+[amcl-5] [INFO] [1757604920.151799226] [amcl]: Running Nav2 LifecycleNode rcl preshutdown (amcl)
+[amcl-5] [INFO] [1757604920.151937967] [amcl]: Cleaning up
+[controller_server-6] [INFO] [1757604920.151702005] [rclcpp]: signal_handler(signum=2)
+[controller_server-6] [INFO] [1757604920.152150987] [controller_server]: Running Nav2 LifecycleNode rcl preshutdown (controller_server)
+[controller_server-6] [INFO] [1757604920.152222272] [controller_server]: Cleaning up
+[lifecycle_manager-11] [INFO] [1757604920.151741448] [rclcpp]: signal_handler(signum=2)
+[lifecycle_manager-11] [INFO] [1757604920.151858801] [lifecycle_manager_navigation]: Running Nav2 LifecycleManager rcl preshutdown (lifecycle_manager_navigation)
+[map_server-4] [INFO] [1757604920.151753751] [rclcpp]: signal_handler(signum=2)
+[map_server-4] [INFO] [1757604920.151879844] [map_server]: Running Nav2 LifecycleNode rcl preshutdown (map_server)
+[map_server-4] [INFO] [1757604920.152012064] [map_server]: Cleaning up
+[map_server-4] [INFO] [1757604920.152068339] [map_server]: Destroying bond (map_server) to lifecycle manager.
+[waypoint_follower-10] [INFO] [1757604920.152142214] [rclcpp]: signal_handler(signum=2)
+[planner_server-7] [INFO] [1757604920.152198080] [rclcpp]: signal_handler(signum=2)
+[planner_server-7] [INFO] [1757604920.152325321] [planner_server]: Running Nav2 LifecycleNode rcl preshutdown (planner_server)
+[planner_server-7] [INFO] [1757604920.152394259] [planner_server]: Cleaning up
+[parameter_bridge-1] [INFO] [1757604920.152213777] [rclcpp]: signal_handler(signum=2)
+[controller_server-6] [INFO] [1757604920.152497643] [local_costmap.local_costmap]: Cleaning up
+[waypoint_follower-10] [INFO] [1757604920.152612368] [waypoint_follower]: Running Nav2 LifecycleNode rcl preshutdown (waypoint_follower)
+[waypoint_follower-10] [INFO] [1757604920.152673944] [waypoint_follower]: Destroying bond (waypoint_follower) to lifecycle manager.
+[waypoint_follower-10] [INFO] [1757604920.157530803] [waypoint_follower]: Destroying
+[rviz2-12] [INFO] [1757604920.151666798] [rclcpp]: signal_handler(signum=2)
+[amcl-5] [INFO] [1757604920.156732349] [amcl]: Destroying bond (amcl) to lifecycle manager.
+[map_server-4] [INFO] [1757604920.161315874] [map_server]: Destroying
+[behavior_server-8] [INFO] [1757604920.162573458] [behavior_server]: Destroying
+[bt_navigator-9] [INFO] [1757604920.163972040] [bt_navigator]: Destroying
+[amcl-5] [INFO] [1757604920.178140057] [amcl]: Destroying
+[planner_server-7] [INFO] [1757604920.200112027] [global_costmap.global_costmap]: Cleaning up
+[controller_server-6] [INFO] [1757604920.200663130] [controller_server]: Destroying bond (controller_server) to lifecycle manager.
+[planner_server-7] [INFO] [1757604920.206429557] [planner_server]: Cleaning up plugin GridBased of type NavfnPlanner
+[planner_server-7] [INFO] [1757604920.206516825] [planner_server]: Destroying plugin GridBased of type NavfnPlanner
+[planner_server-7] [INFO] [1757604920.212504038] [planner_server]: Destroying bond (planner_server) to lifecycle manager.
+[planner_server-7] [INFO] [1757604920.237186253] [global_costmap.global_costmap]: Destroying
+[controller_server-6] [INFO] [1757604920.237608104] [local_costmap.local_costmap]: Destroying
+[controller_server-6] [INFO] [1757604920.244805449] [controller_server]: Destroying
+[planner_server-7] [INFO] [1757604920.245464478] [planner_server]: Destroying
+[px4_odometry_bridge.py-3] Traceback (most recent call last):
+[px4_odometry_bridge.py-3]   File "/home/dario/Workspaces/ws_sensor_combined/install/px4_ros_com/lib/px4_ros_com/px4_odometry_bridge.py", line 218, in <module>
+[px4_odometry_bridge.py-3]     main()
+[px4_odometry_bridge.py-3]   File "/home/dario/Workspaces/ws_sensor_combined/install/px4_ros_com/lib/px4_ros_com/px4_odometry_bridge.py", line 214, in main
+[px4_odometry_bridge.py-3]     rclpy.shutdown()
+[px4_odometry_bridge.py-3]   File "/opt/ros/jazzy/lib/python3.12/site-packages/rclpy/__init__.py", line 134, in shutdown
+[px4_odometry_bridge.py-3]     _shutdown(context=context)
+[px4_odometry_bridge.py-3]   File "/opt/ros/jazzy/lib/python3.12/site-packages/rclpy/utilities.py", line 82, in shutdown
+[px4_odometry_bridge.py-3]     context.shutdown()
+[px4_odometry_bridge.py-3]   File "/opt/ros/jazzy/lib/python3.12/site-packages/rclpy/context.py", line 129, in shutdown
+[px4_odometry_bridge.py-3]     self.__context.shutdown()
+[px4_odometry_bridge.py-3] rclpy._rclpy_pybind11.RCLError: failed to shutdown: rcl_shutdown already called on the given context, at ./src/rcl/init.c:333
+[px4_tf_bridge.py-2] Traceback (most recent call last):
+[px4_tf_bridge.py-2]   File "/home/dario/Workspaces/ws_sensor_combined/install/px4_ros_com/lib/px4_ros_com/px4_tf_bridge.py", line 146, in <module>
+[px4_tf_bridge.py-2]     main()
+[px4_tf_bridge.py-2]   File "/home/dario/Workspaces/ws_sensor_combined/install/px4_ros_com/lib/px4_ros_com/px4_tf_bridge.py", line 143, in main
+[px4_tf_bridge.py-2]     rclpy.shutdown()
+[px4_tf_bridge.py-2]   File "/opt/ros/jazzy/lib/python3.12/site-packages/rclpy/__init__.py", line 134, in shutdown
+[px4_tf_bridge.py-2]     _shutdown(context=context)
+[px4_tf_bridge.py-2]   File "/opt/ros/jazzy/lib/python3.12/site-packages/rclpy/utilities.py", line 82, in shutdown
+[px4_tf_bridge.py-2]     context.shutdown()
+[px4_tf_bridge.py-2]   File "/opt/ros/jazzy/lib/python3.12/site-packages/rclpy/context.py", line 129, in shutdown
+[px4_tf_bridge.py-2]     self.__context.shutdown()
+[px4_tf_bridge.py-2] rclpy._rclpy_pybind11.RCLError: failed to shutdown: rcl_shutdown already called on the given context, at ./src/rcl/init.c:333
+[INFO] [parameter_bridge-1]: process has finished cleanly [pid 55172]
+[INFO] [waypoint_follower-10]: process has finished cleanly [pid 55253]
+[INFO] [bt_navigator-9]: process has finished cleanly [pid 55252]
+[INFO] [behavior_server-8]: process has finished cleanly [pid 55251]
+[INFO] [map_server-4]: process has finished cleanly [pid 55247]
+[INFO] [amcl-5]: process has finished cleanly [pid 55248]
+[INFO] [rviz2-12]: process has finished cleanly [pid 55430]
+[INFO] [planner_server-7]: process has finished cleanly [pid 55250]
+[INFO] [controller_server-6]: process has finished cleanly [pid 55249]
+[ERROR] [px4_odometry_bridge.py-3]: process has died [pid 55174, exit code 1, cmd '/home/dario/Workspaces/ws_sensor_combined/install/px4_ros_com/lib/px4_ros_com/px4_odometry_bridge.py --ros-args -r __node:=px4_odometry_bridge --params-file /tmp/launch_params_0lplzwp7'].
+[ERROR] [px4_tf_bridge.py-2]: process has died [pid 55173, exit code 1, cmd '/home/dario/Workspaces/ws_sensor_combined/install/px4_ros_com/lib/px4_ros_com/px4_tf_bridge.py --ros-args -r __node:=px4_tf_bridge --params-file /tmp/launch_params_y0j8ufwf'].
+[ERROR] [lifecycle_manager-11]: process[lifecycle_manager-11] failed to terminate '5' seconds after receiving 'SIGINT', escalating to 'SIGTERM'
+[INFO] [lifecycle_manager-11]: sending signal 'SIGTERM' to process[lifecycle_manager-11]
+[lifecycle_manager-11] [INFO] [1757604925.169458155] [rclcpp]: signal_handler(signum=15)
+[ERROR] [lifecycle_manager-11]: process[lifecycle_manager-11] failed to terminate '10.0' seconds after receiving 'SIGTERM', escalating to 'SIGKILL'
+[INFO] [lifecycle_manager-11]: sending signal 'SIGKILL' to process[lifecycle_manager-11]
+[ERROR] [lifecycle_manager-11]: process has died [pid 55254, exit code -9, cmd '/opt/ros/jazzy/lib/nav2_lifecycle_manager/lifecycle_manager --ros-args -r __node:=lifecycle_manager_navigation --params-file /tmp/launch_params_juiyq7kb'].

@@ -1,0 +1,4 @@
+collision_monitor:
+  ros__parameters:
+    use_realtime_priority: false
+    stop_on_unknown_data: false
